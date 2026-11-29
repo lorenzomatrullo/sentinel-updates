@@ -3,24 +3,56 @@
   <channel>
     <title>Sentinel Updates</title>
     <item>
-      <title>Version 3.5.1</title>
-      <sparkle:version>92</sparkle:version>
-      <sparkle:shortVersionString>3.5.1</sparkle:shortVersionString>
+      <title>Version 3.6.0</title>
+      <sparkle:version>93</sparkle:version>
+      <sparkle:shortVersionString>3.6.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Sentinel v3.5.1 (build 92)</h2>
+<h2>Sentinel v3.6.0 (build 93)</h2>
+<h3>What's New in Sentinel v3.6.0</h3>
+<h3>Features</h3>
+<ul>
+  <li>Add a Playing Next list to the Dynamic Notch and the Lock Screen, with up to 100 songs Music will play next and a button to move any of them up next</li>
+  <li>Add a new onboarding that shows each feature at work and asks for each permission when its feature comes up</li>
+  <li>Choose between a free trial and a license key during onboarding, or start the trial later in License settings</li>
+  <li>Bring back Help &amp; Feedback as its own page in Settings</li>
+</ul>
 <h3>Improvements</h3>
 <ul>
-  <li>Hotfix: Stop volume and brightness keys running to max</li>
+  <li>Introduce a new Liquid Glass app icon and menu bar icon</li>
+  <li>Install updates automatically and relaunch, waiting while Stay Awake is on, then show what changed</li>
+  <li>Remove the Check for Updates button, since updates now install on their own</li>
+  <li>Show the Lock Screen's Now Playing card and buttons in clear Liquid Glass, darker in Dark Mode</li>
+  <li>Raise the Lock Screen's Now Playing card slightly</li>
+  <li>Rename the Glass style to Liquid Glass, keeping your setting</li>
+  <li>Show the Task Manager's back button and the Settings search field in your chosen style</li>
+  <li>Make Frosted and Solid controls easier to see in Light and Dark Mode</li>
+  <li>Use the same usage gauge colors in Light and Dark Mode</li>
+  <li>Open the Playing Next list already filled, and load long queues faster</li>
+  <li>Fold an open list away smoothly with the player when the notch closes</li>
+  <li>Lock the Mac when the lid closes with Stay Awake on and an external display connected, and let that display sleep</li>
+  <li>Start the free trial only when you choose to</li>
+  <li>Show Purchase Email and License Key as placeholders when redeeming a key</li>
+  <li>Add Italian for every new string</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+  <li>Fix a freeze when allowing System Audio</li>
+  <li>Tuck the Dynamic Notch behind the camera housing again in full screen apps</li>
+  <li>Open Settings, onboarding, and update windows in front and active</li>
+  <li>Keep floating panels in their active look</li>
+  <li>Return to the previous window when the Dynamic Notch closes</li>
+  <li>Keep the hover circle around the Playing Next buttons whole</li>
+  <li>Keep the separator between the notch buttons centered in Dynamic Notch settings</li>
 </ul>
 ]]></description>
       <sparkle:criticalUpdate />
-      <pubDate>Fri, 27 Nov 2026 13:44:16 +0100</pubDate>
+      <pubDate>Sun, 29 Nov 2026 13:42:08 +0100</pubDate>
       <enclosure
         url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/latest/Sentinel.zip"
         type="application/octet-stream"
-        length="12010329"
-        sparkle:edSignature="uxZM/xePVK7ut0uRr8QAUv5GB0MhXk5K1qZKY0is9FTqtnuvhgL8kaOk8x2zjD8Ip1c4Y4O+iEXaoV+yjapYCA==" />
+        length="7217404"
+        sparkle:edSignature="uEs1VPjKV+w1OCLIjFq1ipsO/d2CeUh6Ee3WKq5Q8ZychlyAkSKa3v7uzb8vh3EtP7ya/iFYBg79iT9fKrnlDw==" />
     </item>
   </channel>
 </rss>

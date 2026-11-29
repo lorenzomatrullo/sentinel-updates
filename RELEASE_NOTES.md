@@ -1,5 +1,41 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.6.0 (build 93)
+
+## What's New in Sentinel v3.6.0
+
+### Features
+- Add a Playing Next list to the Dynamic Notch and the Lock Screen, with up to 100 songs Music will play next and a button to move any of them up next
+- Add a new onboarding that shows each feature at work and asks for each permission when its feature comes up
+- Choose between a free trial and a license key during onboarding, or start the trial later in License settings
+- Bring back Help & Feedback as its own page in Settings
+
+### Improvements
+- Introduce a new Liquid Glass app icon and menu bar icon
+- Install updates automatically and relaunch, waiting while Stay Awake is on, then show what changed
+- Remove the Check for Updates button, since updates now install on their own
+- Show the Lock Screen's Now Playing card and buttons in clear Liquid Glass, darker in Dark Mode
+- Raise the Lock Screen's Now Playing card slightly
+- Rename the Glass style to Liquid Glass, keeping your setting
+- Show the Task Manager's back button and the Settings search field in your chosen style
+- Make Frosted and Solid controls easier to see in Light and Dark Mode
+- Use the same usage gauge colors in Light and Dark Mode
+- Open the Playing Next list already filled, and load long queues faster
+- Fold an open list away smoothly with the player when the notch closes
+- Lock the Mac when the lid closes with Stay Awake on and an external display connected, and let that display sleep
+- Start the free trial only when you choose to
+- Show Purchase Email and License Key as placeholders when redeeming a key
+- Add Italian for every new string
+
+### Fixes
+- Fix a freeze when allowing System Audio
+- Tuck the Dynamic Notch behind the camera housing again in full screen apps
+- Open Settings, onboarding, and update windows in front and active
+- Keep floating panels in their active look
+- Return to the previous window when the Dynamic Notch closes
+- Keep the hover circle around the Playing Next buttons whole
+- Keep the separator between the notch buttons centered in Dynamic Notch settings
+
 ## Sentinel v3.5.1 (build 92)
 
 ### Improvements
