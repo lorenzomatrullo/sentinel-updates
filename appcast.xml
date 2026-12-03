@@ -24,12 +24,12 @@
     </item>
     <item>
       <title>Version 3.7.1</title>
-      <sparkle:version>96</sparkle:version>
+      <sparkle:version>97</sparkle:version>
       <sparkle:shortVersionString>3.7.1</sparkle:shortVersionString>
       <sparkle:channel>experimental</sparkle:channel>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Sentinel v3.7.1 (build 96, Experimental)</h2>
+<h2>Sentinel v3.7.1 (build 97, Experimental)</h2>
 <h3>Features</h3>
 <ul>
   <li>Add a Claude Code page in Settings to switch Claude Code between your Claude accounts and API keys without signing in again, with everything kept in your keychain</li>
@@ -40,14 +40,18 @@
   <li>Sign in again to an account whose sign-in expired, with its email filled in</li>
   <li>Warn when a setting outside Sentinel keeps Claude Code from using the account or key you choose</li>
 </ul>
+<h3>Fixes</h3>
+<ul>
+  <li>Go back to the Stable release without Sentinel closing, asking for your password when your Mac needs it</li>
+</ul>
 ]]></description>
       <sparkle:criticalUpdate />
-      <pubDate>Thu, 03 Dec 2026 15:07:45 +0100</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:23:36 +0100</pubDate>
       <enclosure
         url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/experimental/Sentinel.zip"
         type="application/octet-stream"
-        length="7798240"
-        sparkle:edSignature="VhV22gIfQlcCK4WktpEaGTxHWr4BGH9FYcx05d/vWf/HmzMhezDfd4ZBs/9UE92XrwcKzDwtumcUYYLvoQBpAw==" />
+        length="7804610"
+        sparkle:edSignature="/GNaD+CABY7tJhYk3vVgIHe5IGGysUSVpIq4mUL8+dW6ir2oNqrFsI4tJmYVeW26WhkrmctTLYakIBuLkNV9AQ==" />
     </item>
   </channel>
 </rss>
