@@ -1,5 +1,15 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.7.0 (build 94)
+
+### Improvements
+- Explain where Color Scheme and Style apply, with info buttons in Appearance settings
+- Show only the version in About when Sentinel is up to date
+- Add Italian for every new string
+
+### Fixes
+- Keep the Task Manager and other panels open when you change Style, and restyle them right away
+
 ## Sentinel v3.6.0 (build 93)
 
 ## What's New in Sentinel v3.6.0
