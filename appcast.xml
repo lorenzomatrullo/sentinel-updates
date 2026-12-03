@@ -4,29 +4,23 @@
     <title>Sentinel Updates</title>
     <item>
       <title>Version 3.7.0</title>
-      <sparkle:version>94</sparkle:version>
+      <sparkle:version>95</sparkle:version>
       <sparkle:shortVersionString>3.7.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Sentinel v3.7.0 (build 94)</h2>
-<h3>Improvements</h3>
+<h2>Sentinel v3.7.0 (build 95)</h2>
+<h3>Hotfix</h3>
 <ul>
-  <li>Explain where Color Scheme and Style apply, with info buttons in Appearance settings</li>
-  <li>Show only the version in About when Sentinel is up to date</li>
-  <li>Add Italian for every new string</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-  <li>Keep the Task Manager and other panels open when you change Style, and restyle them right away</li>
+  <li>Bring back Check for Updates in About, with a spinner while Sentinel checks, downloads or installs, and a message when it’s up to date or the check fails</li>
 </ul>
 ]]></description>
       <sparkle:criticalUpdate />
-      <pubDate>Thu, 03 Dec 2026 14:45:14 +0100</pubDate>
+      <pubDate>Thu, 03 Dec 2026 15:01:09 +0100</pubDate>
       <enclosure
         url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/latest/Sentinel.zip"
         type="application/octet-stream"
-        length="7278514"
-        sparkle:edSignature="eiPwqqgORm2GeoU2gLE7mtfljAj8csf4iPnp5iFqdZgai/d7AfQV3rpduVPXGYAKeWyyMb+4nrU384xF6yt1Cg==" />
+        length="7289320"
+        sparkle:edSignature="b4ov6lIYzXHrK6/4CAMsdYWi2WlzR8ZeirtJMD+f55P9b8GqfxEIaQfvx+w1YKNJOteaxKYU/zs7guLDdJ1WAQ==" />
     </item>
   </channel>
 </rss>

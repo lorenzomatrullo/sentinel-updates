@@ -1,5 +1,10 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.7.0 (build 95)
+
+### Hotfix
+- Bring back Check for Updates in About, with a spinner while Sentinel checks, downloads or installs, and a message when it’s up to date or the check fails
+
 ## Sentinel v3.7.0 (build 94)
 
 ### Improvements
