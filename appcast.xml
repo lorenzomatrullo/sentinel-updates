@@ -22,5 +22,32 @@
         length="7289320"
         sparkle:edSignature="b4ov6lIYzXHrK6/4CAMsdYWi2WlzR8ZeirtJMD+f55P9b8GqfxEIaQfvx+w1YKNJOteaxKYU/zs7guLDdJ1WAQ==" />
     </item>
+    <item>
+      <title>Version 3.7.1</title>
+      <sparkle:version>96</sparkle:version>
+      <sparkle:shortVersionString>3.7.1</sparkle:shortVersionString>
+      <sparkle:channel>experimental</sparkle:channel>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sentinel v3.7.1 (build 96, Experimental)</h2>
+<h3>Features</h3>
+<ul>
+  <li>Add a Claude Code page in Settings to switch Claude Code between your Claude accounts and API keys without signing in again, with everything kept in your keychain</li>
+  <li>Add the Cleaner: click the disk ring in Task Manager to clear caches, logs, temporary files and old Xcode data, move downloads you haven’t opened in a while to the Trash, and quit idle apps holding on to memory</li>
+</ul>
+<h3>Improvements</h3>
+<ul>
+  <li>Sign in again to an account whose sign-in expired, with its email filled in</li>
+  <li>Warn when a setting outside Sentinel keeps Claude Code from using the account or key you choose</li>
+</ul>
+]]></description>
+      <sparkle:criticalUpdate />
+      <pubDate>Thu, 03 Dec 2026 15:07:45 +0100</pubDate>
+      <enclosure
+        url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/experimental/Sentinel.zip"
+        type="application/octet-stream"
+        length="7798240"
+        sparkle:edSignature="VhV22gIfQlcCK4WktpEaGTxHWr4BGH9FYcx05d/vWf/HmzMhezDfd4ZBs/9UE92XrwcKzDwtumcUYYLvoQBpAw==" />
+    </item>
   </channel>
 </rss>

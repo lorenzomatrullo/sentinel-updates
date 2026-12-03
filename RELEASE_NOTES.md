@@ -1,5 +1,15 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.7.1 (build 96, Experimental)
+
+### Features
+- Add a Claude Code page in Settings to switch Claude Code between your Claude accounts and API keys without signing in again, with everything kept in your keychain
+- Add the Cleaner: click the disk ring in Task Manager to clear caches, logs, temporary files and old Xcode data, move downloads you haven’t opened in a while to the Trash, and quit idle apps holding on to memory
+
+### Improvements
+- Sign in again to an account whose sign-in expired, with its email filled in
+- Warn when a setting outside Sentinel keeps Claude Code from using the account or key you choose
+
 ## Sentinel v3.7.0 (build 95)
 
 ### Hotfix
