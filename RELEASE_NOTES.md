@@ -1,5 +1,29 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.7.2 (build 99, Experimental)
+
+## What's New in Sentinel v3.7.2 (Experimental)
+
+### Features
+- Add device connections to the Dynamic Notch, showing Bluetooth headphones, speakers, keyboards, mice, trackpads, and controllers as they connect, with their battery
+- Add a guide over System Settings that shows where to allow Accessibility and Full Disk Access
+
+### Improvements
+- Open the Cleaner in Task Manager’s Disk tab, and clean caches, logs, temporary files, old Xcode data, and idle apps with one button
+- Remove only what’s safe to clean, leaving out downloads, Mail attachments, and the Trash
+- Ask for each permission only when its feature needs it, never at launch
+- Show your exact AirPods model or output device in the volume
+- Show the top of the next song below Playing Next, so it’s clear the list scrolls
+- Keep Claude Code accounts in a device-only keychain
+- Respect Reduce Motion throughout Sentinel, and improve VoiceOver in onboarding and the Cleaner
+- Show Experimental release notes only on the Experimental channel
+
+### Fixes
+- Keep the volume from appearing when headphones connect or disconnect
+- Keep long scrolling names from running under what sits beside them
+- Stop the bundle ID from flickering in Task Manager
+- Show a message when Sentinel can’t quit or reopen an app, or the camera is unavailable
+
 ## Sentinel v3.7.1 (build 98, Experimental)
 
 ### Features

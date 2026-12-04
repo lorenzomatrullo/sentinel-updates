@@ -23,36 +23,44 @@
         sparkle:edSignature="b4ov6lIYzXHrK6/4CAMsdYWi2WlzR8ZeirtJMD+f55P9b8GqfxEIaQfvx+w1YKNJOteaxKYU/zs7guLDdJ1WAQ==" />
     </item>
     <item>
-      <title>Version 3.7.1</title>
-      <sparkle:version>98</sparkle:version>
-      <sparkle:shortVersionString>3.7.1</sparkle:shortVersionString>
+      <title>Version 3.7.2</title>
+      <sparkle:version>99</sparkle:version>
+      <sparkle:shortVersionString>3.7.2</sparkle:shortVersionString>
       <sparkle:channel>experimental</sparkle:channel>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Sentinel v3.7.1 (build 98, Experimental)</h2>
+<h2>Sentinel v3.7.2 (build 99, Experimental)</h2>
 <h3>Features</h3>
 <ul>
-  <li>Add a Claude Code page in Settings to switch Claude Code between your Claude accounts and API keys without signing in again, with everything kept in your keychain</li>
-  <li>Add the Cleaner: click the disk ring in Task Manager to clear caches, logs, temporary files and old Xcode data, move downloads you haven’t opened in a while to the Trash, and quit idle apps holding on to memory</li>
+  <li>Add device connections to the Dynamic Notch, showing Bluetooth headphones, speakers, keyboards, mice, trackpads, and controllers as they connect, with their battery</li>
+  <li>Add a guide over System Settings that shows where to allow Accessibility and Full Disk Access</li>
 </ul>
 <h3>Improvements</h3>
 <ul>
-  <li>Sign in again to an account whose sign-in expired, with its email filled in</li>
-  <li>Warn when a setting outside Sentinel keeps Claude Code from using the account or key you choose</li>
+  <li>Open the Cleaner in Task Manager’s Disk tab, and clean caches, logs, temporary files, old Xcode data, and idle apps with one button</li>
+  <li>Remove only what’s safe to clean, leaving out downloads, Mail attachments, and the Trash</li>
+  <li>Ask for each permission only when its feature needs it, never at launch</li>
+  <li>Show your exact AirPods model or output device in the volume</li>
+  <li>Show the top of the next song below Playing Next, so it’s clear the list scrolls</li>
+  <li>Keep Claude Code accounts in a device-only keychain</li>
+  <li>Respect Reduce Motion throughout Sentinel, and improve VoiceOver in onboarding and the Cleaner</li>
+  <li>Show Experimental release notes only on the Experimental channel</li>
 </ul>
 <h3>Fixes</h3>
 <ul>
-  <li>Go back to the Stable release reliably, with Sentinel reopening on its own afterward</li>
-  <li>Ask for your password when going back to Stable only if your Mac needs it, such as after installing Sentinel with the installer package</li>
+  <li>Keep the volume from appearing when headphones connect or disconnect</li>
+  <li>Keep long scrolling names from running under what sits beside them</li>
+  <li>Stop the bundle ID from flickering in Task Manager</li>
+  <li>Show a message when Sentinel can’t quit or reopen an app, or the camera is unavailable</li>
 </ul>
 ]]></description>
       <sparkle:criticalUpdate />
-      <pubDate>Thu, 03 Dec 2026 15:42:58 +0100</pubDate>
+      <pubDate>Fri, 04 Dec 2026 16:41:34 +0100</pubDate>
       <enclosure
         url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/experimental/Sentinel.zip"
         type="application/octet-stream"
-        length="7805518"
-        sparkle:edSignature="9LWnCqxyXTqSUPpOxdfWUA/Lffa8r/EZMVaR8f+6W/P/NEc4BZUAgupfDhl98nTPetJsWoQ7pG3OZTmambo8Cg==" />
+        length="7966629"
+        sparkle:edSignature="07vd+wNcQzzUMzRz0pVCcqqjJUzLKy+mWV0cjNid/A/0/b11BWnPT/pjaPsU5dkuiUQZaPve0PbKCZuIzZt2Ag==" />
     </item>
   </channel>
 </rss>
