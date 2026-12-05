@@ -1,5 +1,23 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.8.2 (build 100, Experimental)
+
+## What's New in Sentinel v3.8.2 (Experimental)
+
+## What’s New in Sentinel v3.8.2 (build 100, Experimental)
+
+### Features
+- Add Voice Dictation: hold the right Option key to dictate in any app. To start, add your Groq API key in Settings
+- Add Turn On Automatically to Stay Awake, keeping your Mac awake while Claude Code works
+
+### Improvements
+- Use the window in front as context when dictating, so names come out right
+- Mute audio while you dictate, and show your voice in the Dynamic Notch
+- Ask for Microphone and Screen Recording access in onboarding or when you turn on Voice Dictation
+- Ask before turning off Stay Awake from the menu bar
+- Move the Stay Awake settings to the Claude Code tab
+- Keep the Claude account in use at the top
+
 ## Sentinel v3.7.2 (build 99, Experimental)
 
 ## What's New in Sentinel v3.7.2 (Experimental)
