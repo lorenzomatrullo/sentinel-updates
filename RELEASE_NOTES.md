@@ -1,5 +1,36 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.8.4 (build 104)
+
+## What's New in Sentinel v3.8.4
+
+### Features
+- Add Voice Dictation: hold the right Option key to dictate in any app
+- Add a Claude page to the Dynamic Notch with your usage limits and alerts
+- Switch between Claude accounts in Settings without signing in again
+- Get a sound and notch alert when Claude finishes
+- Turn on Stay Awake automatically while Claude works
+- Add the Cleaner to Task Manager’s Disk tab to free up space with one click
+- Show Bluetooth devices in the Dynamic Notch as they connect
+- Add Claude Session to Menu Bar Stats
+- Add 13 languages, including French, German, Spanish, Japanese, and Chinese
+
+### Improvements
+- Swipe up or down in the Dynamic Notch to switch between Music and Claude
+- Show your exact AirPods model in the volume
+- Show the next song peeking below Playing Next
+- Ask for each permission only when its feature needs it
+- Ask before turning off Stay Awake from the menu bar
+- Show a copied color as a notch alert
+- Smooth the image converter’s animation
+- Respect Reduce Motion throughout Sentinel
+
+### Fixes
+- Keep the volume from appearing when headphones connect
+- Keep long scrolling names within their space
+- Stop the bundle ID flickering in Task Manager
+- Show a message when an app can’t quit or reopen
+
 ## Sentinel v3.8.3 (build 103)
 
 ## What's New in Sentinel v3.8.3
