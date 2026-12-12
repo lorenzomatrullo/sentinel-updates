@@ -3,26 +3,6 @@
   <channel>
     <title>Sentinel Updates</title>
     <item>
-      <title>Version 3.7.0</title>
-      <sparkle:version>95</sparkle:version>
-      <sparkle:shortVersionString>3.7.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[
-<h2>Sentinel v3.7.0 (build 95)</h2>
-<h3>Hotfix</h3>
-<ul>
-  <li>Bring back Check for Updates in About, with a spinner while Sentinel checks, downloads or installs, and a message when it’s up to date or the check fails</li>
-</ul>
-]]></description>
-      <sparkle:criticalUpdate />
-      <pubDate>Thu, 03 Dec 2026 15:01:09 +0100</pubDate>
-      <enclosure
-        url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/latest/Sentinel.zip"
-        type="application/octet-stream"
-        length="7289320"
-        sparkle:edSignature="b4ov6lIYzXHrK6/4CAMsdYWi2WlzR8ZeirtJMD+f55P9b8GqfxEIaQfvx+w1YKNJOteaxKYU/zs7guLDdJ1WAQ==" />
-    </item>
-    <item>
       <title>Version 3.8.2</title>
       <sparkle:version>100</sparkle:version>
       <sparkle:shortVersionString>3.8.2</sparkle:shortVersionString>
@@ -53,6 +33,53 @@
         type="application/octet-stream"
         length="8235035"
         sparkle:edSignature="w2VkaZ+3NNmfqZvHtYZWYCXP+FRejweyxqvc1heJM2rTO9qQWVOzc8oMbaG8uce1GjsLfpz3BBUukxIN2z+xBA==" />
+    </item>
+    <item>
+      <title>Version 3.8.3</title>
+      <sparkle:version>103</sparkle:version>
+      <sparkle:shortVersionString>3.8.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sentinel v3.8.3 (build 103)</h2>
+<h3>What’s New in Sentinel v3.8.3</h3>
+<h3>Features</h3>
+<ul>
+  <li>Add Voice Dictation: hold the right Option key to dictate in any app</li>
+  <li>Add a Claude page to the Dynamic Notch with your usage limits and alerts</li>
+  <li>Switch between Claude accounts in Settings without signing in again</li>
+  <li>Get a sound and notch alert when Claude finishes</li>
+  <li>Turn on Stay Awake automatically while Claude works</li>
+  <li>Add the Cleaner to Task Manager’s Disk tab to free up space with one click</li>
+  <li>Show Bluetooth devices in the Dynamic Notch as they connect</li>
+  <li>Add Claude Session to Menu Bar Stats</li>
+  <li>Add 13 languages, including French, German, Spanish, Japanese, and Chinese</li>
+</ul>
+<h3>Improvements</h3>
+<ul>
+  <li>Swipe up or down in the Dynamic Notch to switch between Music and Claude</li>
+  <li>Show your exact AirPods model in the volume</li>
+  <li>Show the next song peeking below Playing Next</li>
+  <li>Ask for each permission only when its feature needs it</li>
+  <li>Ask before turning off Stay Awake from the menu bar</li>
+  <li>Show a copied color as a notch alert</li>
+  <li>Smooth the image converter’s animation</li>
+  <li>Respect Reduce Motion throughout Sentinel</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+  <li>Keep the volume from appearing when headphones connect</li>
+  <li>Keep long scrolling names within their space</li>
+  <li>Stop the bundle ID flickering in Task Manager</li>
+  <li>Show a message when an app can’t quit or reopen</li>
+</ul>
+]]></description>
+      <sparkle:criticalUpdate />
+      <pubDate>Sat, 12 Dec 2026 15:11:15 +0100</pubDate>
+      <enclosure
+        url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/latest/Sentinel.zip"
+        type="application/octet-stream"
+        length="8769000"
+        sparkle:edSignature="QpQRUvgx4PkZn/jppd0nI8BwFp7i0NMFOWVJqM/zuO54xWKfRw6IZJAPXRCoSuSJk4CQrl9cKWjDTdUTKH5BDQ==" />
     </item>
   </channel>
 </rss>
