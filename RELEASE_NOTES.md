@@ -4,8 +4,6 @@
 
 ## What's New in Sentinel v3.8.3
 
-## What’s New in Sentinel v3.8.3
-
 ### Features
 - Add Voice Dictation: hold the right Option key to dictate in any app
 - Add a Claude page to the Dynamic Notch with your usage limits and alerts

@@ -41,7 +41,6 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <h2>Sentinel v3.8.3 (build 103)</h2>
-<h3>What’s New in Sentinel v3.8.3</h3>
 <h3>Features</h3>
 <ul>
   <li>Add Voice Dictation: hold the right Option key to dictate in any app</li>
