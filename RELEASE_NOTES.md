@@ -1,5 +1,26 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.8.6 (build 107)
+
+## What's New in Sentinel v3.8.6
+
+### Improvements
+- Support macOS 27.3, which renames Accessibility to System & App Protection Override
+- Guide you step by step through each permission in System Settings
+- Explain once after setup what changed in macOS 27.3 and what Sentinel uses the permission for
+- Finish setup without every permission, and see which are still off
+- Turn on the Dynamic Notch by default, with Playing Next as the left button
+- Ask for Music and Spotify access when you add their buttons in Settings
+- See the notch play in Settings as you change its buttons
+
+### Fixes
+- Alert only when Claude Code finishes your prompt, not for background tasks or terminal commands
+- Keep the buttons you choose for Music in the notch
+- Hide an internal audio device from the notch's outputs
+- Show the full Keyboard Cleaning warning in the menu bar
+- Keep the Pro card from covering the setup slide
+- Format usage alert percentages for each language
+
 ## Sentinel v3.8.4 (build 104)
 
 ## What's New in Sentinel v3.8.4

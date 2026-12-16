@@ -35,50 +35,39 @@
         sparkle:edSignature="w2VkaZ+3NNmfqZvHtYZWYCXP+FRejweyxqvc1heJM2rTO9qQWVOzc8oMbaG8uce1GjsLfpz3BBUukxIN2z+xBA==" />
     </item>
     <item>
-      <title>Version 3.8.4</title>
-      <sparkle:version>104</sparkle:version>
-      <sparkle:shortVersionString>3.8.4</sparkle:shortVersionString>
+      <title>Version 3.8.6</title>
+      <sparkle:version>107</sparkle:version>
+      <sparkle:shortVersionString>3.8.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
-<h2>Sentinel v3.8.4 (build 104)</h2>
-<h3>Features</h3>
-<ul>
-  <li>Add Voice Dictation: hold the right Option key to dictate in any app</li>
-  <li>Add a Claude page to the Dynamic Notch with your usage limits and alerts</li>
-  <li>Switch between Claude accounts in Settings without signing in again</li>
-  <li>Get a sound and notch alert when Claude finishes</li>
-  <li>Turn on Stay Awake automatically while Claude works</li>
-  <li>Add the Cleaner to Task Manager’s Disk tab to free up space with one click</li>
-  <li>Show Bluetooth devices in the Dynamic Notch as they connect</li>
-  <li>Add Claude Session to Menu Bar Stats</li>
-  <li>Add 13 languages, including French, German, Spanish, Japanese, and Chinese</li>
-</ul>
+<h2>Sentinel v3.8.6 (build 107)</h2>
 <h3>Improvements</h3>
 <ul>
-  <li>Swipe up or down in the Dynamic Notch to switch between Music and Claude</li>
-  <li>Show your exact AirPods model in the volume</li>
-  <li>Show the next song peeking below Playing Next</li>
-  <li>Ask for each permission only when its feature needs it</li>
-  <li>Ask before turning off Stay Awake from the menu bar</li>
-  <li>Show a copied color as a notch alert</li>
-  <li>Smooth the image converter’s animation</li>
-  <li>Respect Reduce Motion throughout Sentinel</li>
+  <li>Support macOS 27.3, which renames Accessibility to System &amp; App Protection Override</li>
+  <li>Guide you step by step through each permission in System Settings</li>
+  <li>Explain once after setup what changed in macOS 27.3 and what Sentinel uses the permission for</li>
+  <li>Finish setup without every permission, and see which are still off</li>
+  <li>Turn on the Dynamic Notch by default, with Playing Next as the left button</li>
+  <li>Ask for Music and Spotify access when you add their buttons in Settings</li>
+  <li>See the notch play in Settings as you change its buttons</li>
 </ul>
 <h3>Fixes</h3>
 <ul>
-  <li>Keep the volume from appearing when headphones connect</li>
-  <li>Keep long scrolling names within their space</li>
-  <li>Stop the bundle ID flickering in Task Manager</li>
-  <li>Show a message when an app can’t quit or reopen</li>
+  <li>Alert only when Claude Code finishes your prompt, not for background tasks or terminal commands</li>
+  <li>Keep the buttons you choose for Music in the notch</li>
+  <li>Hide an internal audio device from the notch's outputs</li>
+  <li>Show the full Keyboard Cleaning warning in the menu bar</li>
+  <li>Keep the Pro card from covering the setup slide</li>
+  <li>Format usage alert percentages for each language</li>
 </ul>
 ]]></description>
       <sparkle:criticalUpdate />
-      <pubDate>Sat, 12 Dec 2026 15:24:18 +0100</pubDate>
+      <pubDate>Wed, 16 Dec 2026 15:16:27 +0100</pubDate>
       <enclosure
         url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/latest/Sentinel.zip"
         type="application/octet-stream"
-        length="8769018"
-        sparkle:edSignature="h+lX/qRm+Dt0gCpQ5SMxqmSwx9D2mMKzpKoDEGKf/5UkrCUt4g3j+qN5+JkSzoLim4BdqVvKh693c0l3PFXRAg==" />
+        length="8837211"
+        sparkle:edSignature="XdyMlgXaTnpHEqxMdl2mXt0Hbvg/cLEqzF/cZp0y2hcBAyd7pXNztqsOkMP85xR4KBNpBNkTkNQuurZtWj+QBg==" />
     </item>
   </channel>
 </rss>
