@@ -3,38 +3,6 @@
   <channel>
     <title>Sentinel Updates</title>
     <item>
-      <title>Version 3.8.2</title>
-      <sparkle:version>100</sparkle:version>
-      <sparkle:shortVersionString>3.8.2</sparkle:shortVersionString>
-      <sparkle:channel>experimental</sparkle:channel>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[
-<h2>Sentinel v3.8.2 (build 100, Experimental)</h2>
-<h3>What’s New in Sentinel v3.8.2 (build 100, Experimental)</h3>
-<h3>Features</h3>
-<ul>
-  <li>Add Voice Dictation: hold the right Option key to dictate in any app. To start, add your Groq API key in Settings</li>
-  <li>Add Turn On Automatically to Stay Awake, keeping your Mac awake while Claude Code works</li>
-</ul>
-<h3>Improvements</h3>
-<ul>
-  <li>Use the window in front as context when dictating, so names come out right</li>
-  <li>Mute audio while you dictate, and show your voice in the Dynamic Notch</li>
-  <li>Ask for Microphone and Screen Recording access in onboarding or when you turn on Voice Dictation</li>
-  <li>Ask before turning off Stay Awake from the menu bar</li>
-  <li>Move the Stay Awake settings to the Claude Code tab</li>
-  <li>Keep the Claude account in use at the top</li>
-</ul>
-]]></description>
-      <sparkle:criticalUpdate />
-      <pubDate>Sat, 05 Dec 2026 18:21:12 +0100</pubDate>
-      <enclosure
-        url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/experimental/Sentinel.zip"
-        type="application/octet-stream"
-        length="8235035"
-        sparkle:edSignature="w2VkaZ+3NNmfqZvHtYZWYCXP+FRejweyxqvc1heJM2rTO9qQWVOzc8oMbaG8uce1GjsLfpz3BBUukxIN2z+xBA==" />
-    </item>
-    <item>
       <title>Version 3.8.6</title>
       <sparkle:version>107</sparkle:version>
       <sparkle:shortVersionString>3.8.6</sparkle:shortVersionString>
@@ -68,6 +36,45 @@
         type="application/octet-stream"
         length="8837211"
         sparkle:edSignature="XdyMlgXaTnpHEqxMdl2mXt0Hbvg/cLEqzF/cZp0y2hcBAyd7pXNztqsOkMP85xR4KBNpBNkTkNQuurZtWj+QBg==" />
+    </item>
+    <item>
+      <title>Version 3.9.1</title>
+      <sparkle:version>109</sparkle:version>
+      <sparkle:shortVersionString>3.9.1</sparkle:shortVersionString>
+      <sparkle:channel>experimental</sparkle:channel>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sentinel v3.9.1 (build 109, Experimental)</h2>
+<h3>Features</h3>
+<ul>
+  <li>Add a choice of dictation key and smooth the Running panel</li>
+  <li>Add Notch Chat tabs and tasks, and refine the notch's alert glass</li>
+  <li>Add Notch Chat context and sizes, focus layering and a low battery alert</li>
+  <li>Add slash commands and chat resuming to the notch chat</li>
+  <li>Add a Claude Code terminal to the notch</li>
+</ul>
+<h3>Improvements</h3>
+<ul>
+  <li>Hold Notch Chat messages, bring Liquid Glass to every notch state and fix settings gaps</li>
+  <li>Show Notch Chat alerts and levels in a pill below the chat</li>
+  <li>Show live diffs in the Notch Chat and remove the dictation screenshot</li>
+  <li>Show volume and brightness in the Notch Chat and smooth its opening</li>
+  <li>Show dictation in the notch chat's field</li>
+  <li>Bring Claude Code's Terminal features to the notch chat</li>
+  <li>Polish the notch chat's messages, field and animations</li>
+  <li>Animate new chats and refine Escape in the notch chat</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+  <li>Fix a crash after Claude replies and sample stats only while shown</li>
+</ul>
+]]></description>
+      <pubDate>Tue, 22 Dec 2026 15:31:45 +0100</pubDate>
+      <enclosure
+        url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/experimental/Sentinel-3.9.1-109.zip"
+        type="application/octet-stream"
+        length="13244817"
+        sparkle:edSignature="fA0SpNLB2S12rrEa7qYYAMSR6vt6YpGGBrX6giyh2K1TBZIZi0JeGc9cOYvDwgSeZl5fs5RwSpE1LZu6U9L9Ag==" />
     </item>
   </channel>
 </rss>

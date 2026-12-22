@@ -1,5 +1,29 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.9.1 (build 109, Experimental)
+
+## What's New in Sentinel v3.9.1 (Experimental)
+
+### Features
+- Add a choice of dictation key and smooth the Running panel
+- Add Notch Chat tabs and tasks, and refine the notch's alert glass
+- Add Notch Chat context and sizes, focus layering and a low battery alert
+- Add slash commands and chat resuming to the notch chat
+- Add a Claude Code terminal to the notch
+
+### Improvements
+- Hold Notch Chat messages, bring Liquid Glass to every notch state and fix settings gaps
+- Show Notch Chat alerts and levels in a pill below the chat
+- Show live diffs in the Notch Chat and remove the dictation screenshot
+- Show volume and brightness in the Notch Chat and smooth its opening
+- Show dictation in the notch chat's field
+- Bring Claude Code's Terminal features to the notch chat
+- Polish the notch chat's messages, field and animations
+- Animate new chats and refine Escape in the notch chat
+
+### Fixes
+- Fix a crash after Claude replies and sample stats only while shown
+
 ## Sentinel v3.8.6 (build 107)
 
 ## What's New in Sentinel v3.8.6
