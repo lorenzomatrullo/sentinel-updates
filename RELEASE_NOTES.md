@@ -1,5 +1,60 @@
 # Sentinel – Release Notes
 
+## Sentinel v3.9.2 (build 110)
+
+## What's New in Sentinel v3.9.2
+
+### Features
+- Add Notch Chat: swipe left on the notch to chat with Claude Code
+- Keep chats open in tabs, or resume earlier ones
+- Run terminal and slash commands
+- Choose the model, effort, and permission mode
+- See Claude’s edits as live diffs
+- Copy, edit, or retry messages, and undo file changes
+- See a chat’s context use and what’s running
+- Attach files, dictate, and get suggestions as you type
+- Put messages on hold while Claude replies
+- Answer Claude Code’s requests in the notch
+- See when Claude is working, even over your music
+- Click Claude’s logo to go to its Terminal tab or your editor
+- Drop files on the notch to convert them or ask Claude
+- Turn on Low Power Mode from a low battery alert
+- Choose your Voice Dictation key, and hold or toggle it
+- Include the latest crash in bug reports, if you choose
+
+### Improvements
+- Remove the Full Disk Access and Screen Recording permissions
+- Ask before cleaning, and show the space it frees
+- Bring Liquid Glass to every state of the notch
+- See held images in the closed notch
+- Drop files that are still being saved
+- Find lyrics for more songs
+- Copy dictated text when there’s no text field
+- Stop dictation after 12 minutes
+- Resume Stay Awake if Sentinel relaunches while Claude works
+- Say why Sentinel Pro turned off
+- Check for a renewal before locking Sentinel Pro
+- Lock only after repeated failed license checks
+- Use far less memory for Claude’s usage
+- Sample stats only while they’re shown
+- Hide settings that don’t apply, and find more in search
+- Show menu bar tooltips sooner
+
+### Fixes
+- Fix a crash with Claude’s finish sound
+- Wait for background agents before saying Claude finished
+- Keep JetBrains, Android Studio, and Poetry data when cleaning
+- Leave apps using audio alone when cleaning
+- Keep dictating when the microphone changes
+- Restore the sound if Sentinel quits during dictation
+- Restore the speakers after a crash with the lid closed
+- Hide the volume when the lid opens or closes
+- Keep file drops on the built-in display
+- Back up settings that can’t be opened
+- Restore your Claude account if Sentinel quits during sign-in
+- Reset the language and Launch on Start with all settings
+- Mirror windows in right-to-left languages
+
 ## Sentinel v3.9.1 (build 109, Experimental)
 
 ## What's New in Sentinel v3.9.1 (Experimental)

@@ -3,41 +3,6 @@
   <channel>
     <title>Sentinel Updates</title>
     <item>
-      <title>Version 3.8.6</title>
-      <sparkle:version>107</sparkle:version>
-      <sparkle:shortVersionString>3.8.6</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[
-<h2>Sentinel v3.8.6 (build 107)</h2>
-<h3>Improvements</h3>
-<ul>
-  <li>Support macOS 27.3, which renames Accessibility to System &amp; App Protection Override</li>
-  <li>Guide you step by step through each permission in System Settings</li>
-  <li>Explain once after setup what changed in macOS 27.3 and what Sentinel uses the permission for</li>
-  <li>Finish setup without every permission, and see which are still off</li>
-  <li>Turn on the Dynamic Notch by default, with Playing Next as the left button</li>
-  <li>Ask for Music and Spotify access when you add their buttons in Settings</li>
-  <li>See the notch play in Settings as you change its buttons</li>
-</ul>
-<h3>Fixes</h3>
-<ul>
-  <li>Alert only when Claude Code finishes your prompt, not for background tasks or terminal commands</li>
-  <li>Keep the buttons you choose for Music in the notch</li>
-  <li>Hide an internal audio device from the notch's outputs</li>
-  <li>Show the full Keyboard Cleaning warning in the menu bar</li>
-  <li>Keep the Pro card from covering the setup slide</li>
-  <li>Format usage alert percentages for each language</li>
-</ul>
-]]></description>
-      <sparkle:criticalUpdate />
-      <pubDate>Wed, 16 Dec 2026 15:16:27 +0100</pubDate>
-      <enclosure
-        url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/latest/Sentinel.zip"
-        type="application/octet-stream"
-        length="8837211"
-        sparkle:edSignature="XdyMlgXaTnpHEqxMdl2mXt0Hbvg/cLEqzF/cZp0y2hcBAyd7pXNztqsOkMP85xR4KBNpBNkTkNQuurZtWj+QBg==" />
-    </item>
-    <item>
       <title>Version 3.9.1</title>
       <sparkle:version>109</sparkle:version>
       <sparkle:shortVersionString>3.9.1</sparkle:shortVersionString>
@@ -75,6 +40,75 @@
         type="application/octet-stream"
         length="13244817"
         sparkle:edSignature="fA0SpNLB2S12rrEa7qYYAMSR6vt6YpGGBrX6giyh2K1TBZIZi0JeGc9cOYvDwgSeZl5fs5RwSpE1LZu6U9L9Ag==" />
+    </item>
+    <item>
+      <title>Version 3.9.2</title>
+      <sparkle:version>110</sparkle:version>
+      <sparkle:shortVersionString>3.9.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Sentinel v3.9.2 (build 110)</h2>
+<h3>Features</h3>
+<ul>
+  <li>Add Notch Chat: swipe left on the notch to chat with Claude Code</li>
+  <li>Keep chats open in tabs, or resume earlier ones</li>
+  <li>Run terminal and slash commands</li>
+  <li>Choose the model, effort, and permission mode</li>
+  <li>See Claude’s edits as live diffs</li>
+  <li>Copy, edit, or retry messages, and undo file changes</li>
+  <li>See a chat’s context use and what’s running</li>
+  <li>Attach files, dictate, and get suggestions as you type</li>
+  <li>Put messages on hold while Claude replies</li>
+  <li>Answer Claude Code’s requests in the notch</li>
+  <li>See when Claude is working, even over your music</li>
+  <li>Click Claude’s logo to go to its Terminal tab or your editor</li>
+  <li>Drop files on the notch to convert them or ask Claude</li>
+  <li>Turn on Low Power Mode from a low battery alert</li>
+  <li>Choose your Voice Dictation key, and hold or toggle it</li>
+  <li>Include the latest crash in bug reports, if you choose</li>
+</ul>
+<h3>Improvements</h3>
+<ul>
+  <li>Remove the Full Disk Access and Screen Recording permissions</li>
+  <li>Ask before cleaning, and show the space it frees</li>
+  <li>Bring Liquid Glass to every state of the notch</li>
+  <li>See held images in the closed notch</li>
+  <li>Drop files that are still being saved</li>
+  <li>Find lyrics for more songs</li>
+  <li>Copy dictated text when there’s no text field</li>
+  <li>Stop dictation after 12 minutes</li>
+  <li>Resume Stay Awake if Sentinel relaunches while Claude works</li>
+  <li>Say why Sentinel Pro turned off</li>
+  <li>Check for a renewal before locking Sentinel Pro</li>
+  <li>Lock only after repeated failed license checks</li>
+  <li>Use far less memory for Claude’s usage</li>
+  <li>Sample stats only while they’re shown</li>
+  <li>Hide settings that don’t apply, and find more in search</li>
+  <li>Show menu bar tooltips sooner</li>
+</ul>
+<h3>Fixes</h3>
+<ul>
+  <li>Fix a crash with Claude’s finish sound</li>
+  <li>Wait for background agents before saying Claude finished</li>
+  <li>Keep JetBrains, Android Studio, and Poetry data when cleaning</li>
+  <li>Leave apps using audio alone when cleaning</li>
+  <li>Keep dictating when the microphone changes</li>
+  <li>Restore the sound if Sentinel quits during dictation</li>
+  <li>Restore the speakers after a crash with the lid closed</li>
+  <li>Hide the volume when the lid opens or closes</li>
+  <li>Keep file drops on the built-in display</li>
+  <li>Back up settings that can’t be opened</li>
+  <li>Restore your Claude account if Sentinel quits during sign-in</li>
+  <li>Reset the language and Launch on Start with all settings</li>
+  <li>Mirror windows in right-to-left languages</li>
+</ul>
+]]></description>
+      <pubDate>Thu, 24 Dec 2026 12:12:27 +0100</pubDate>
+      <enclosure
+        url="https://github.com/lorenzomatrullo/sentinel-updates/releases/download/latest/Sentinel-3.9.2-110.zip"
+        type="application/octet-stream"
+        length="13868701"
+        sparkle:edSignature="mpSJ+VXM/kPKCOenIdwPR1ynaEWz0EaPnsQ6yoHz3KImqpM17/F465d6vQ1iXVxxRe+PIqwQ+GUa+n0pOpqWDw==" />
     </item>
   </channel>
 </rss>
